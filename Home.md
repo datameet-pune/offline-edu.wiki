@@ -1,3 +1,8 @@
+## Forms
+
+* [Submit a Resource](https://docs.google.com/forms/d/e/1FAIpQLSfK2UJR6Md5aEzXGXCC0kuNF43Pkfw6NTFxQZJXrd3dEamhDA/viewform)
+* [Pilot testing signup](https://docs.google.com/forms/d/e/1FAIpQLSfK2UJR6Md5aEzXGXCC0kuNF43Pkfw6NTFxQZJXrd3dEamhDA/viewform)
+
 ## Sources
 
 1. RACHEL project:
