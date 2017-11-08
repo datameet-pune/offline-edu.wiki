@@ -1,9 +1,19 @@
+Welcome. For a quick intro, please see the **[[Initiating mailer]]**.
+
+Still have to put up the actual listing of resources.
+
+I'm looking at bringing in things over and above the standard edu resources. Some guiding thoughts, which can very well be paradoxes:
+
+1. There is a curiosity to know more about the world beyond one's locality that shouldn't be ignored while we prioritize acting locally.
+2. Learning to communicate in English is an important and wanted skill while respecting and honoring the native culture and language too.
+3. If people can achieve things and make a good living for themselves where they are, then they won't be pushed to over-crowded cities.
+
 ## Forms
 
 * [Submit a Resource](https://docs.google.com/forms/d/e/1FAIpQLSfK2UJR6Md5aEzXGXCC0kuNF43Pkfw6NTFxQZJXrd3dEamhDA/viewform)
 * [Pilot testing signup](https://docs.google.com/forms/d/e/1FAIpQLSfK2UJR6Md5aEzXGXCC0kuNF43Pkfw6NTFxQZJXrd3dEamhDA/viewform)
 
-## Sources
+## Some well known Sources
 
 1. RACHEL project:
 <http://dev.worldpossible.org/cgi/rachelmods.pl?filter_lang=en>
@@ -23,5 +33,3 @@ and youtube channel: <https://www.youtube.com/channel/UCT7EcU7rC44DiS3RkfZzZMg>
 
 8. NPTEL e-learning college-level courses by MHRD : <http://www.nptel.ac.in/>
 
-
-[[Initiating mailer]]
